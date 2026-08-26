@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_FORM</title>
+</head>
+<body>
+    <h2>Create Form In HTML</h2>
+    <h3>Registration Form</h3>
+    <form>
+        <label>Full Name</label><br>
+        <input type="text" name="name" placeholder="Full name" required maxlength="10"><br>
+        <label>Email</label><br>
+        <input type="email" name="email" placeholder="Your E-Mail" required maxlength="50"><br>
+        <label>Password</label><br>
+        <input type="password" name="password" placeholder="Your Password" required naxlength="50"><br>
+        <label>Date of Birth</label>
+        <input type="date" name="date" required><br>
+        <label>Class</label><br>
+        <select>
+            <option>X-1</option>
+            <option>X-2</option>
+            <option>X-3</option>
+        </select>
+        <label>Gender</label><br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female <br>
+        <label>Skills</label><br>
+        <input type="checkbox" name="skills">HTML
+        <input type="checkbox" name="skills">CSS
+        <input type="checkbox" name="skills">JavaScripts <br>
+        <label>About Yourself</label><br>
+        <textarea rows="5" cols="49" placeholder="Describe about Yourself here..."></textarea>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+</html>
